@@ -1,0 +1,1078 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tribal Upliftment Activity — Vardhman Sanskar Dham</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D9822B',
+        'light-primary': '#872108',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A8381E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#27695D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AEEFE0',
+        'light-on-secondary-container': '#003730',
+        'light-tertiary': '#004B70',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CAE6FF',
+        'light-on-tertiary-container': '#001E30',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FCDBD4',
+        'light-on-surface-variant': '#58423C',
+        'light-outline': '#715953',
+        'light-outline-variant': '#DFC0B8',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#FFB4A3',
+        'dark-primary': '#FFB4A3',
+        'dark-on-primary': '#621000',
+        'dark-primary-container': '#A8381E',
+        'dark-on-primary-container': '#FFCDC2',
+        'dark-secondary': '#93D3C5',
+        'dark-on-secondary': '#003730',
+        'dark-secondary-container': '#075348',
+        'dark-on-secondary-container': '#AEEFE0',
+        'dark-tertiary': '#8DCDFF',
+        'dark-on-tertiary': '#00344F',
+        'dark-tertiary-container': '#006493',
+        'dark-on-tertiary-container': '#CAE6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#58423C',
+        'dark-on-surface-variant': '#DFC0B8',
+        'dark-outline': '#A78A84',
+        'dark-outline-variant': '#58423C',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#A8381E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Yrsa:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Announcement Bar (Shell Parity) -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-gutter-lg">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Active announcement" class="inline-block w-2 h-2 rounded-full bg-accent shrink-0"></span>
+          <p class="font-body text-body-sm text-light-on-primary">
+            <span class="font-label text-label-sm uppercase tracking-wider mr-gutter-xs">[Placeholder: Current Announcement]</span>
+            Chaturmasik Chovihar registration &amp; seasonal Kendra schedule — confirm dates with trust office.
+          </p>
+        </div>
+        <a href="tel:+918591169090" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-primary hover:underline shrink-0 tabular-nums">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Animal Helpline: +91 85911 69090</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Header Navigation (Shell Parity) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant relative md:sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-gutter-lg min-h-20 py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">temple_hindu</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-headline-sm text-light-on-surface leading-tight">Vardhman Sanskar Dham</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Est. 09 Dec 2001 · Mumbai</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#programs" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Programs</a>
+          <a href="#impact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Impact</a>
+          <a href="#stories" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Announcements &amp; Stories</a>
+          <a href="#participate" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Participate</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#donate" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">volunteer_activism</span>
+            <span data-design-text-token="label-lg">Donate Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Contextual Breadcrumb & Activity Hero -->
+      <section data-cms-block="tribal-hero" class="bg-light-surface-container-lowest border-b border-light-outline-variant py-section-sm px-gutter-lg">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant">
+            <a href="#home" class="hover:text-light-primary inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+              <span>Home</span>
+            </a>
+            <span>/</span>
+            <span>Programs</span>
+            <span>/</span>
+            <span class="text-light-on-surface">Tribal Upliftment</span>
+          </nav>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-6 flex flex-col gap-gutter-md">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md self-start whitespace-nowrap">
+                <span data-cms-section="tribal-hero" data-cms-field="subheading" data-design-text-token="label-md">Social Upliftment · Gujarat</span>
+              </span>
+              <h1 data-cms-section="tribal-hero" data-cms-field="heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+                Tribal Upliftment &amp; Adivasi Hostel Support
+              </h1>
+              <p data-cms-section="tribal-hero" data-cms-field="description" data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Supporting the holistic education and daily wellbeing of around 1,400 Adivasi children from underserved families across 8 hostels in Gujarat&#39;s Chhota Udaipur and Narmada districts.
+              </p>
+              <div class="flex items-center gap-gutter-md pt-gutter-xs">
+                <a data-cms-section="tribal-hero" data-cms-field="ctaLink" href="#participate" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-md font-label text-label-lg hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+                  <span data-cms-section="tribal-hero" data-cms-field="ctaLabel">Sponsor a Student Kit</span>
+                </a>
+                <a href="#contact" class="inline-flex items-center justify-center bg-light-surface-container-lowest text-light-primary border border-light-outline-variant px-gutter-lg py-3 rounded-md font-label text-label-lg hover:bg-light-surface-container-low">
+                  <span>Ask Trust Office</span>
+                </a>
+              </div>
+              <div data-cms-section="tribal-hero" data-cms-field="attachments" hidden class="flex flex-wrap gap-2 pt-1"></div>
+            </div>
+
+            <div class="col-span-6 rounded-md overflow-hidden border border-light-outline-variant aspect-[16/10]">
+              <img data-cms-section="tribal-hero" data-cms-field="imageSrc" src="../../assets/images/image-01.png" alt="Smiling Adivasi students holding school kits outside a sunlit hostel in Gujarat" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dated Activity Metrics -->
+      <section id="impact" class="py-section-sm px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+            <span class="font-mono text-mono-md text-light-secondary">ONGOING · GUJARAT</span>
+            <p class="font-display text-display-md text-light-primary tabular-nums">~1,400</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Adivasi children supported annually with food, clothing, and education.</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+            <span class="font-mono text-mono-md text-light-secondary">DISTRICTS COVERED</span>
+            <p class="font-display text-display-md text-light-primary tabular-nums">8 Hostels</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Located across Chhota Udaipur &amp; Narmada districts in Gujarat.</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+            <span class="font-mono text-mono-md text-light-secondary">SUPPORT SCOPE</span>
+            <p class="font-display text-display-md text-light-primary tabular-nums">4 Pillars</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">Year-round food grains, school kits &amp; tuition, garments, and infrastructure.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- What This Program Provides -->
+      <section class="py-section-lg px-gutter-lg bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="max-w-2xl">
+            <h2 class="font-headline text-display-md text-light-on-surface mb-gutter-xs">What Each Hostel Receives</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Direct, practical support tailored to keep students healthy, equipped, and focused on their studies.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md items-start h-full">
+              <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">rice_bowl</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">Year-Round Food Grains</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Nutritious staple food grains supplied for the entire academic year across all 8 hostels.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md items-start h-full">
+              <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">School Kits &amp; Tuition Fees</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Complete learning kits, stationery, and tuition fee coverage so families face no barrier to schooling.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md items-start h-full">
+              <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">checkroom</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">Readymade Garments</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Seasonal clothing and school uniforms distributed directly to hostel students.</p>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex gap-gutter-md items-start h-full">
+              <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home_work</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">School &amp; Hostel Renovation</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Ongoing construction and renovation of hostel rooms, study spaces, and sanitation facilities.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Announcements, Stories & Ways to Participate -->
+      <section id="stories" class="py-section-lg px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-6 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Field Updates &amp; Stories</h2>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-secondary">[PLACEHOLDER: HOSTEL UPDATE &amp; STORY]</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Chhota Udaipur &amp; Narmada Hostel Dispatch</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                [Placeholder: Insert verified 2026 distribution dates, specific hostel names, and a teacher or student quote once provided by the Gujarat coordination team.]
+              </p>
+            </article>
+          </div>
+
+          <div id="participate" class="md:col-span-6 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-light-on-surface">How You Can Support</h2>
+            <article id="donate" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-light-on-surface">Contribute to Tribal Upliftment</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  [Placeholder: Specify verified sponsorship tiers — e.g. annual school kit or grain contribution amount — once confirmed by trust accounts.]
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                <a href="#contact" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-md font-label text-label-lg hover:bg-light-primary-container">
+                  [Placeholder: Donate to This Program]
+                </a>
+                <span class="font-label text-label-sm text-light-on-surface-variant">12A Tax Exempt</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer id="contact" class="bg-light-inverse-surface text-light-inverse-on-surface py-section-sm px-gutter-lg">
+      <div class="max-w-7xl mx-auto grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-inverse-on-surface">Vardhman Sanskar Dham</h2>
+          <p class="font-body text-body-md opacity-90">
+            Charitable Trust (Reg. No. E-19790 · Est. 09/12/2001). Head Office: Bhavani Krupa Building, 1st Floor, J.S.S. Road, Opp. Girgaon Church, Opera House, Mumbai 400004.
+          </p>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md mb-gutter-xs">Direct Helplines &amp; Email</h3>
+          <p class="font-body text-body-sm tabular-nums">Animal Ambulance: +91 85911 69090 / +91 86552 52573</p>
+          <p class="font-body text-body-sm tabular-nums">Chaturmasik Chovihar: +91 87799 10406</p>
+          <p class="font-body text-body-sm tabular-nums">General Inquiries: +91 93231 99325 (Ajaybhai)</p>
+          <p class="font-body text-body-sm">Email: vsdham@gmail.com</p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md mb-gutter-xs">Mumbai Kendras</h3>
+          <p class="font-body text-body-sm opacity-90">Opera House, Princes Street, Ghatkopar, Malad, Kandivali, Bhayander, Mira Road, Virar, Dombivali, Mulund &amp; Bhiwandi.</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto pt-gutter-lg flex items-center justify-between text-body-sm opacity-80">
+        <span>Vardhman Sanskar Dham · Mumbai, India</span>
+        <span>12A Certified Charitable Trust</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Sponsorship Modal -->
+  <div id="sponsor-modal" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/60 flex items-center justify-center p-gutter-lg">
+    <div role="dialog" aria-modal="true" aria-labelledby="sponsor-modal-title" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <h2 id="sponsor-modal-title" class="font-headline text-headline-md text-light-on-surface">Sponsor Tribal Upliftment</h2>
+        <button type="button" id="close-sponsor-modal" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant">Select a support option for the 8 Adivasi hostels in Chhota Udaipur &amp; Narmada districts:</p>
+      <div class="grid grid-cols-2 gap-gutter-sm" id="kit-options">
+        <button type="button" data-kit="1 Student Kit" class="kit-btn p-3 rounded-md border border-light-primary bg-light-surface-variant text-light-on-surface font-label text-label-md text-left">1 Student Kit<span class="block font-body text-body-sm text-light-on-surface-variant">[Placeholder: INR]</span></button>
+        <button type="button" data-kit="5 Student Kits" class="kit-btn p-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md text-left">5 Student Kits<span class="block font-body text-body-sm text-light-on-surface-variant">[Placeholder: INR]</span></button>
+        <button type="button" data-kit="10 Student Kits" class="kit-btn p-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md text-left">10 Student Kits<span class="block font-body text-body-sm text-light-on-surface-variant">[Placeholder: INR]</span></button>
+        <button type="button" data-kit="Hostel Grain Supply" class="kit-btn p-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md text-left">Hostel Grain Supply<span class="block font-body text-body-sm text-light-on-surface-variant">[Placeholder: INR]</span></button>
+      </div>
+      <div id="sponsor-confirm" hidden class="p-3 rounded-md bg-light-secondary-container text-light-on-secondary-container font-body text-body-sm">
+        Selected: <strong id="selected-kit-label">1 Student Kit</strong>. [Placeholder: Connect verified 12A payment gateway / UPI QR or call +91 93231 99325.]
+      </div>
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" id="confirm-sponsor-btn" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-md font-label text-label-lg hover:bg-light-primary-container">Proceed to Donate</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var modal = document.getElementById('sponsor-modal');
+      var closeBtn = document.getElementById('close-sponsor-modal');
+      var confirmBox = document.getElementById('sponsor-confirm');
+      var confirmBtn = document.getElementById('confirm-sponsor-btn');
+      var selectedLabel = document.getElementById('selected-kit-label');
+      var activeKit = '1 Student Kit';
+
+      document.querySelectorAll('a[href="#participate"], a[href="#donate"]').forEach(function (el) {
+        if (el.textContent.indexOf('Sponsor') !== -1 || el.textContent.indexOf('Donate') !== -1) {
+          el.addEventListener('click', function (e) {
+            e.preventDefault();
+            modal.removeAttribute('hidden');
+          });
+        }
+      });
+
+      if (closeBtn) closeBtn.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.setAttribute('hidden', ''); });
+
+      document.querySelectorAll('.kit-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeKit = btn.getAttribute('data-kit');
+          selectedLabel.textContent = activeKit;
+          document.querySelectorAll('.kit-btn').forEach(function (b) {
+            b.className = 'kit-btn p-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md text-left';
+          });
+          btn.className = 'kit-btn p-3 rounded-md border border-light-primary bg-light-surface-variant text-light-on-surface font-label text-label-md text-left';
+        });
+      });
+
+      if (confirmBtn) confirmBtn.addEventListener('click', function () { confirmBox.removeAttribute('hidden'); });
+    })();
+  </script>
+  <script>(function (global) {
+  'use strict';
+
+  var STORAGE_KEY = 'vsd_admin_pages_v1';
+
+  var DEFAULT_PAGES = {
+    homepage: {
+      title: 'Homepage',
+      slug: 'homepage.html',
+      liveHref: 'homepage.html',
+      sections: [
+        {
+          id: 'home-hero-1',
+          name: 'Hero Slider — Slide 1 (Tribal Upliftment)',
+          type: 'Hero Banner',
+          heading: 'Tribal Upliftment in Gujarat',
+          subheading: 'Featured VSD Activity',
+          description: 'Supporting Adivasi hostel students with annual food grains, school kits, and tuition.',
+          ctaLabel: 'Explore this activity',
+          ctaLink: 'tribal-upliftment.html',
+          imageSrc: '../../images/program_tribal_upliftment.jpg',
+          imageAlt: 'Adivasi students holding school kits outside a Gujarat hostel',
+          videoUrl: '',
+          attachments: []
+        },
+        {
+          id: 'home-cards-grid',
+          name: 'Explore Our Work — Featured Card',
+          type: 'Activity Card',
+          heading: 'Tapovan Vidhyalay',
+          subheading: 'Education Wing · Est. 2005',
+          description: 'CBSE schooling blended with moral values, yoga, and Jain cultural sanskar for holistic growth.',
+          ctaLabel: 'Learn more',
+          ctaLink: 'tapovan-vidhyalay.html',
+          imageSrc: '../../images/program_education.jpg',
+          imageAlt: 'Students learning in a Tapovan Vidhyalay classroom',
+          videoUrl: 'https://www.youtube.com/watch?v=placeholder-vsd-tapovan',
+          attachments: [
+            { name: 'VSD_Annual_Overview_2025.pdf', size: '1.4 MB' }
+          ]
+        },
+        {
+          id: 'home-quick-links',
+          name: 'Quick Links & Announcements Strip',
+          type: 'Links & Notice',
+          heading: 'Latest Updates & Media Gallery',
+          subheading: 'Homepage Strip',
+          description: '[Placeholder: Add upcoming Chaturmas or trust announcement text here.]',
+          ctaLabel: 'Open Gallery',
+          ctaLink: '#our-work',
+          imageSrc: '../../images/hero_community_seva.jpg',
+          imageAlt: 'Vardhman Sanskar Dham community gathering',
+          videoUrl: '',
+          attachments: [
+            { name: 'Trust_12A_Certificate_E19790.pdf', size: '420 KB' }
+          ]
+        }
+      ]
+    },
+    tapovan: {
+      title: 'Tapovan Vidhyalay',
+      slug: 'tapovan-vidhyalay.html',
+      liveHref: 'tapovan-vidhyalay.html',
+      sections: [
+        {
+          id: 'tapovan-hero',
+          name: 'Hero & School Overview',
+          type: 'Hero Banner',
+          heading: 'Tapovan Vidhyalay — Values-Driven CBSE Education',
+          subheading: 'Education Initiative',
+          description: 'Nurturing young minds with modern academics, cultural roots, and Gyan Deepak scholarship support.',
+          ctaLabel: 'Support a Student',
+          ctaLink: '#donate',
+          imageSrc: '../../images/program_education.jpg',
+          imageAlt: 'Tapovan Vidhyalay classroom',
+          videoUrl: '',
+          attachments: [
+            { name: 'Tapovan_Admission_Prospectus.pdf', size: '2.1 MB' }
+          ]
+        }
+      ]
+    },
+    animal: {
+      title: 'Animal Welfare (Jivdaya)',
+      slug: 'animal-welfare.html',
+      liveHref: 'animal-welfare.html',
+      sections: [
+        {
+          id: 'animal-hero',
+          name: 'Jivdaya & Karuna Bhuvan Hero',
+          type: 'Hero Banner',
+          heading: 'Compassionate Rescue & Shelter Across Mumbai',
+          subheading: 'Jivdaya Wing · Helpline +91 85911 69090',
+          description: 'Mobile animal ambulances, Karuna Bhuvan bird care at Ghatkopar, and Panjrapole cow fodder support.',
+          ctaLabel: 'Call Animal Helpline',
+          ctaLink: 'tel:+918591169090',
+          imageSrc: '../../images/program_animal_welfare.jpg',
+          imageAlt: 'Caregiver tending to rescued cows and birds',
+          videoUrl: '',
+          attachments: []
+        },
+        {
+          id: 'animal-ambulance',
+          name: 'Mobile Animal Ambulance Wing',
+          type: 'Program Block',
+          heading: '24x7 Roadside Rescue & Veterinary Care',
+          subheading: 'Mumbai Ambulance Network',
+          description: 'Dedicated veterinary ambulances responding to injured street animals and birds.',
+          ctaLabel: 'Sponsor Ambulance Fuel',
+          ctaLink: '#ambulance-wing',
+          imageSrc: '../../images/program_animal_ambulance.jpg',
+          imageAlt: 'Animal rescue ambulance team in Mumbai',
+          videoUrl: '',
+          attachments: []
+        }
+      ]
+    },
+    chovihar: {
+      title: 'Chovihar Scheme',
+      slug: 'chovihar-scheme.html',
+      liveHref: 'chovihar-scheme.html',
+      sections: [
+        {
+          id: 'chovihar-hero',
+          name: 'Chaturmasik Chovihar Hero',
+          type: 'Hero Banner',
+          heading: 'Chaturmasik Chovihar Scheme for Children',
+          subheading: 'Chovihar Desk · +91 87799 10406',
+          description: 'Inspiring children and families to adopt mindful sunset dining through the VSD Chovihar app and daily Chovihar Houses.',
+          ctaLabel: 'Download Chovihar App',
+          ctaLink: 'https://vsdham.co.in/',
+          imageSrc: '../../images/program_chovihar.jpg',
+          imageAlt: 'Families sharing a Chovihar meal before sunset',
+          videoUrl: '',
+          attachments: [
+            { name: 'Chovihar_Rules_&_Timings.pdf', size: '680 KB' }
+          ]
+        }
+      ]
+    },
+    tribal: {
+      title: 'Tribal Upliftment',
+      slug: 'tribal-upliftment.html',
+      liveHref: 'tribal-upliftment.html',
+      sections: [
+        {
+          id: 'tribal-hero',
+          name: 'Gujarat Tribal Upliftment Hero',
+          type: 'Hero Banner',
+          heading: 'Empowering Adivasi Hostel Students in Gujarat',
+          subheading: 'Rural & Tribal Seva',
+          description: 'Providing annual food grains, school kits, garments, and hostel support so children can focus on learning.',
+          ctaLabel: 'Sponsor a School Kit',
+          ctaLink: '#donate',
+          imageSrc: '../../images/program_tribal_upliftment.jpg',
+          imageAlt: 'Adivasi students holding school kits',
+          videoUrl: '',
+          attachments: []
+        }
+      ]
+    },
+    khichdi: {
+      title: 'Mahavir Khichdi Ghar',
+      slug: 'mahavir-khichdi-ghar.html',
+      liveHref: 'mahavir-khichdi-ghar.html',
+      sections: [
+        {
+          id: 'khichdi-hero',
+          name: 'Mahavir Khichdi Ghar Hero',
+          type: 'Hero Banner',
+          heading: 'Serving Daily Warm Meals with Dignity',
+          subheading: 'Food Seva Initiative',
+          description: 'Nutritious, freshly cooked khichdi meals served daily to families, elders, and individuals in need.',
+          ctaLabel: 'Sponsor Daily Meals',
+          ctaLink: '#donate',
+          imageSrc: '../../images/program_khichdi_ghar.jpg',
+          imageAlt: 'Volunteers serving warm khichdi meals',
+          videoUrl: '',
+          attachments: []
+        }
+      ]
+    },
+    paryushan: {
+      title: 'Paryushan Aradhana',
+      slug: 'paryushan-aradhana.html',
+      liveHref: 'paryushan-aradhana.html',
+      sections: [
+        {
+          id: 'paryushan-hero',
+          name: 'Paryushan & Bal Sanskaran Hero',
+          type: 'Hero Banner',
+          heading: 'Paryushan Aradhana & Sunday Bal Sanskaran',
+          subheading: 'Cultural & Spiritual Seva',
+          description: 'Connecting youth and families with community Aradhana teams, Vaiyavach Dham support, and weekly Bal Sanskaran.',
+          ctaLabel: 'Join Bal Sanskaran',
+          ctaLink: '#participate',
+          imageSrc: '../../images/program_jain_culture.jpg',
+          imageAlt: 'Families and children at a Jain cultural gathering',
+          videoUrl: '',
+          attachments: [
+            { name: 'Paryushan_Schedule_Placeholder.pdf', size: '510 KB' }
+          ]
+        }
+      ]
+    },
+    global: {
+      title: 'Global Links, Social & Footer',
+      slug: 'Shared Across All 14 Screens',
+      liveHref: 'homepage.html',
+      sections: [
+        {
+          id: 'global-social',
+          name: 'Official Social Media & App Links',
+          type: 'Global Links',
+          heading: 'Social Channels & Chovihar App URL',
+          subheading: 'Header & Footer Links',
+          description: 'Replace placeholders with official Instagram, YouTube, Facebook, and mobile app store URLs.',
+          ctaLabel: 'Official Website',
+          ctaLink: 'https://vsdham.co.in/',
+          imageSrc: '../../uploads/vsd_logo-b369c4.png',
+          imageAlt: 'Vardhman Sanskar Dham Official Logo',
+          videoUrl: '',
+          attachments: []
+        },
+        {
+          id: 'global-contact',
+          name: 'Head Office & Helpline Numbers',
+          type: 'Trust Details',
+          heading: 'Bhavani Krupa Building, Opera House, Mumbai 400004',
+          subheading: 'Trust Reg. No. E-19790 · Est. 09/12/2001 · 12A Certified',
+          description: 'Animal Helpline: +91 85911 69090 / +91 86552 52573 | Chovihar Desk: +91 87799 10406 | Office (Ajaybhai): +91 93231 99325',
+          ctaLabel: 'Email vsdham@gmail.com',
+          ctaLink: 'mailto:vsdham@gmail.com',
+          imageSrc: '../../uploads/vsd_logo-b369c4.png',
+          imageAlt: 'Vardhman Sanskar Dham Crest',
+          videoUrl: '',
+          attachments: []
+        },
+        {
+          id: 'global-donation',
+          name: 'Donation Payment Gateway & UPI',
+          type: 'Donation Config',
+          heading: '12A Certified Online Donation Link',
+          subheading: 'Donate Modal Action',
+          description: 'Paste the official Razorpay / Trust payment gateway URL used by the Donate button across all pages.',
+          ctaLabel: 'Proceed to Donate',
+          ctaLink: 'https://vsdham.co.in/',
+          imageSrc: '../../uploads/vsd_logo-b369c4.png',
+          imageAlt: 'Trust Donation Badge',
+          videoUrl: '',
+          attachments: [
+            { name: 'Bank_Transfer_Details_E19790.pdf', size: '310 KB' }
+          ]
+        }
+      ]
+    }
+  };
+
+  var basePages = clone(DEFAULT_PAGES);
+
+  function clone(obj) {
+    return JSON.parse(JSON.stringify(obj));
+  }
+
+  function readStorage() {
+    try {
+      var raw = global.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && parsed.homepage) return parsed;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function getDefaultPages() {
+    return clone(basePages);
+  }
+
+  function getPages() {
+    var saved = readStorage();
+    if (saved) return saved;
+    return clone(basePages);
+  }
+
+  function savePages(data) {
+    try {
+      global.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function resetPages() {
+    try {
+      global.localStorage.removeItem(STORAGE_KEY);
+    } catch (e) {}
+    return clone(basePages);
+  }
+
+  function findSection(pageObj, sectionId) {
+    if (!pageObj || !Array.isArray(pageObj.sections)) return null;
+    for (var i = 0; i < pageObj.sections.length; i++) {
+      if (pageObj.sections[i].id === sectionId) return pageObj.sections[i];
+    }
+    return null;
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function isCustomized(val, defaultVal) {
+    return typeof val === 'string' && val.trim() !== '' && val !== defaultVal;
+  }
+
+  function applySectionToEl(el, sec, defaultSec) {
+    var field = el.getAttribute('data-cms-field');
+    if (!field || !sec) return;
+
+    if (field === 'heading' || field === 'subheading' || field === 'description' || field === 'ctaLabel') {
+      if (typeof sec[field] === 'string' && sec[field].trim() !== '') {
+        el.textContent = sec[field];
+      }
+      return;
+    }
+
+    if (field === 'ctaLink') {
+      var linkVal = sec.ctaLink;
+      if (typeof linkVal === 'string' && linkVal.trim() !== '') {
+        var isInternalDesktop = linkVal.indexOf('Desktop.html') !== -1;
+        var isMobileView = (global.location && global.location.pathname && global.location.pathname.indexOf('-mobile') !== -1) ||
+          (document.body && document.body.getAttribute('data-device') === 'mobile');
+        var customized = defaultSec ? isCustomized(linkVal, defaultSec.ctaLink) : true;
+        if (!isMobileView || !isInternalDesktop || customized) {
+          if (el.tagName === 'A') {
+            el.setAttribute('href', linkVal);
+          } else {
+            el.setAttribute('data-cta-link', linkVal);
+          }
+        }
+      }
+      return;
+    }
+
+    if (field === 'imageSrc') {
+      if (typeof sec.imageSrc === 'string' && sec.imageSrc.trim() !== '') {
+        el.setAttribute('src', sec.imageSrc);
+      }
+      if (typeof sec.imageAlt === 'string' && sec.imageAlt.trim() !== '') {
+        el.setAttribute('alt', sec.imageAlt);
+      }
+      return;
+    }
+
+    if (field === 'videoUrl') {
+      var vUrl = typeof sec.videoUrl === 'string' ? sec.videoUrl.trim() : '';
+      if (vUrl) {
+        el.hidden = false;
+        var anchor = el.tagName === 'A' ? el : el.querySelector('a');
+        if (anchor) anchor.setAttribute('href', vUrl);
+        var label = el.querySelector('[data-cms-video-label]');
+        if (label) label.textContent = 'Watch Video';
+      } else {
+        el.hidden = true;
+      }
+      return;
+    }
+
+    if (field === 'attachments') {
+      var list = Array.isArray(sec.attachments) ? sec.attachments : [];
+      if (list.length > 0) {
+        el.hidden = false;
+        el.innerHTML = list.map(function (att) {
+          return '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">' +
+            '<span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">description</span>' +
+            '<span>' + escapeHtml(att.name) + '</span>' +
+            (att.size ? '<span class="text-light-on-surface-variant">(' + escapeHtml(att.size) + ')</span>' : '') +
+            '</span>';
+        }).join('');
+      } else {
+        el.hidden = true;
+        el.innerHTML = '';
+      }
+    }
+  }
+
+  function applyGlobalTokens(pages) {
+    if (!pages || !pages.global) return;
+    var social = findSection(pages.global, 'global-social');
+    var contact = findSection(pages.global, 'global-contact');
+    var donation = findSection(pages.global, 'global-donation');
+
+    if (donation && donation.ctaLink) {
+      document.querySelectorAll('[data-cms-global="donate-link"]').forEach(function (el) {
+        if (el.tagName === 'A') el.setAttribute('href', donation.ctaLink);
+        if (donation.ctaLabel) el.textContent = donation.ctaLabel;
+      });
+    }
+    if (social && social.ctaLink) {
+      document.querySelectorAll('[data-cms-global="official-link"]').forEach(function (el) {
+        if (el.tagName === 'A') el.setAttribute('href', social.ctaLink);
+      });
+    }
+    if (contact) {
+      document.querySelectorAll('[data-cms-global="office-address"]').forEach(function (el) {
+        if (contact.heading) el.textContent = contact.heading;
+      });
+      document.querySelectorAll('[data-cms-global="trust-meta"]').forEach(function (el) {
+        if (contact.subheading) el.textContent = contact.subheading;
+      });
+      document.querySelectorAll('[data-cms-global="contact-email"]').forEach(function (el) {
+        if (contact.ctaLink && el.tagName === 'A') el.setAttribute('href', contact.ctaLink);
+      });
+    }
+  }
+
+  function buildCustomBlockElement(sec) {
+    var section = document.createElement('section');
+    section.setAttribute('data-cms-injected', 'true');
+    section.setAttribute('data-cms-block', sec.id);
+    section.className = 'py-gutter-lg px-gutter-md md:px-gutter-lg bg-light-surface-container-low border-y border-light-outline-variant';
+
+    var hasImage = typeof sec.imageSrc === 'string' && sec.imageSrc.trim() !== '';
+    var hasVideo = typeof sec.videoUrl === 'string' && sec.videoUrl.trim() !== '';
+    var attachments = Array.isArray(sec.attachments) ? sec.attachments : [];
+
+    var attachmentsHtml = '';
+    if (attachments.length > 0) {
+      attachmentsHtml = '<div class="flex flex-wrap gap-2 pt-1">' +
+        attachments.map(function (att) {
+          return '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">' +
+            '<span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">description</span>' +
+            '<span>' + escapeHtml(att.name) + '</span>' +
+            (att.size ? '<span class="text-light-on-surface-variant">(' + escapeHtml(att.size) + ')</span>' : '') +
+            '</span>';
+        }).join('') +
+        '</div>';
+    }
+
+    var ctaHtml = '';
+    if (sec.ctaLabel && sec.ctaLink) {
+      ctaHtml += '<a href="' + escapeHtml(sec.ctaLink) + '" class="inline-flex items-center justify-center gap-1.5 bg-light-primary text-light-on-primary px-gutter-md py-2.5 rounded-md font-label text-label-md hover:bg-light-primary-container transition-colors">' +
+        '<span>' + escapeHtml(sec.ctaLabel) + '</span>' +
+        '<span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>' +
+        '</a>';
+    }
+    if (hasVideo) {
+      ctaHtml += '<a href="' + escapeHtml(sec.videoUrl) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-light-surface-container-lowest text-light-primary border border-light-outline-variant px-gutter-md py-2.5 rounded-md font-label text-label-md hover:border-light-primary transition-colors">' +
+        '<span class="material-symbols-outlined text-[18px]" aria-hidden="true">smart_display</span>' +
+        '<span>Watch Video</span>' +
+        '</a>';
+    }
+
+    var textColClass = hasImage ? 'md:col-span-7' : 'md:col-span-12';
+    var imageHtml = hasImage
+      ? '<div class="md:col-span-5 rounded-md overflow-hidden border border-light-outline-variant aspect-[16/10] bg-light-surface-container">' +
+          '<img src="' + escapeHtml(sec.imageSrc) + '" alt="' + escapeHtml(sec.imageAlt || sec.heading) + '" class="w-full h-full object-cover">' +
+        '</div>'
+      : '';
+
+    section.innerHTML =
+      '<div class="max-w-7xl mx-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md md:gap-gutter-xl items-center">' +
+        '<div class="' + textColClass + ' flex flex-col items-start gap-gutter-xs">' +
+          (sec.subheading
+            ? '<span class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">' + escapeHtml(sec.subheading) + '</span>'
+            : '') +
+          '<h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance">' + escapeHtml(sec.heading) + '</h2>' +
+          (sec.description
+            ? '<p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">' + escapeHtml(sec.description) + '</p>'
+            : '') +
+          (ctaHtml ? '<div class="flex flex-wrap items-center gap-gutter-sm pt-1">' + ctaHtml + '</div>' : '') +
+          attachmentsHtml +
+        '</div>' +
+        imageHtml +
+      '</div>';
+
+    return section;
+  }
+
+  function syncLayoutAndCustomBlocks(pageObj) {
+    if (!pageObj || !Array.isArray(pageObj.sections)) return;
+    var mainEl = document.querySelector('main');
+    if (!mainEl) return;
+
+    // 1. Remove any previously injected custom blocks before re-rendering
+    mainEl.querySelectorAll('[data-cms-injected="true"]').forEach(function (node) {
+      if (node.parentNode) node.parentNode.removeChild(node);
+    });
+
+    // 2. Reorder existing [data-cms-block] sections to match admin order
+    var domBlocks = Array.prototype.slice.call(mainEl.querySelectorAll('[data-cms-block]'));
+    var blockMap = {};
+    domBlocks.forEach(function (el) {
+      var id = el.getAttribute('data-cms-block');
+      if (id) blockMap[id] = el;
+    });
+
+    var orderIndex = {};
+    pageObj.sections.forEach(function (sec, idx) {
+      orderIndex[sec.id] = idx;
+    });
+
+    var managedDomBlocks = domBlocks.filter(function (el) {
+      return Object.prototype.hasOwnProperty.call(orderIndex, el.getAttribute('data-cms-block'));
+    });
+
+    if (managedDomBlocks.length > 1) {
+      var sortedBlocks = managedDomBlocks.slice().sort(function (a, b) {
+        return orderIndex[a.getAttribute('data-cms-block')] - orderIndex[b.getAttribute('data-cms-block')];
+      });
+
+      var needsReorder = false;
+      for (var i = 0; i < managedDomBlocks.length; i++) {
+        if (managedDomBlocks[i] !== sortedBlocks[i]) {
+          needsReorder = true;
+          break;
+        }
+      }
+
+      if (needsReorder) {
+        var markers = managedDomBlocks.map(function (el) {
+          var marker = document.createComment('cms-slot');
+          el.parentNode.insertBefore(marker, el);
+          return marker;
+        });
+        for (var j = 0; j < sortedBlocks.length; j++) {
+          markers[j].parentNode.insertBefore(sortedBlocks[j], markers[j]);
+          markers[j].parentNode.removeChild(markers[j]);
+        }
+      }
+    }
+
+    // 3. Inject custom blocks added in the Admin Panel that are not yet in the DOM
+    var lastExistingEl = null;
+    pageObj.sections.forEach(function (sec) {
+      var existing = blockMap[sec.id];
+      if (existing) {
+        lastExistingEl = existing;
+      } else {
+        var injectedEl = buildCustomBlockElement(sec);
+        if (lastExistingEl && lastExistingEl.parentNode === mainEl) {
+          mainEl.insertBefore(injectedEl, lastExistingEl.nextSibling);
+        } else {
+          mainEl.appendChild(injectedEl);
+        }
+        lastExistingEl = injectedEl;
+      }
+    });
+  }
+
+  function applyPageContent(pageId) {
+    var pages = getPages();
+    var pageObj = pages[pageId];
+    var defaultPageObj = basePages[pageId];
+
+    syncLayoutAndCustomBlocks(pageObj);
+
+    document.querySelectorAll('[data-cms-section]').forEach(function (el) {
+      var targetPageId = el.getAttribute('data-cms-page') || pageId;
+      var secId = el.getAttribute('data-cms-section');
+      var targetPage = pages[targetPageId] || pageObj;
+      var defaultTargetPage = basePages[targetPageId] || defaultPageObj;
+      var sec = findSection(targetPage, secId);
+      var defSec = findSection(defaultTargetPage, secId);
+      if (sec) applySectionToEl(el, sec, defSec);
+    });
+
+    applyGlobalTokens(pages);
+    return pages;
+  }
+
+  function loadFromJson(callback) {
+    var proto = global.location && global.location.protocol;
+    if ((proto === 'http:' || proto === 'https:') && typeof global.fetch === 'function') {
+      global.fetch('../../content.json', { cache: 'no-store' })
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (json) {
+          if (json && json.homepage) {
+            basePages = json;
+          }
+          if (typeof callback === 'function') callback(getPages());
+        })
+        .catch(function () {
+          if (typeof callback === 'function') callback(getPages());
+        });
+    } else {
+      if (typeof callback === 'function') callback(getPages());
+    }
+  }
+
+  var activePageId = null;
+
+  function initPage(pageId) {
+    activePageId = pageId;
+    applyPageContent(pageId);
+    loadFromJson(function () {
+      applyPageContent(pageId);
+    });
+  }
+
+  global.addEventListener('storage', function (e) {
+    if (e && e.key === STORAGE_KEY && activePageId) {
+      applyPageContent(activePageId);
+    }
+  });
+
+  global.VSDContent = {
+    STORAGE_KEY: STORAGE_KEY,
+    getDefaultPages: getDefaultPages,
+    getPages: getPages,
+    savePages: savePages,
+    resetPages: resetPages,
+    loadFromJson: loadFromJson,
+    applyPageContent: applyPageContent,
+    initPage: initPage
+  };
+})(window);
+</script>
+  <script>
+    if (window.VSDContent) window.VSDContent.initPage('tribal');
+  </script>
+
+
+</body></html>
