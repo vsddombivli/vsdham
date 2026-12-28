@@ -1,0 +1,240 @@
+{
+  "homepage": {
+    "title": "Homepage",
+    "slug": "../desktop/homepage.html",
+    "liveHref": "../desktop/homepage.html",
+    "sections": [
+      {
+        "id": "home-hero-1",
+        "name": "Hero Slider — Slide 1 (Tribal Upliftment)",
+        "type": "Hero Banner",
+        "heading": "Tribal Upliftment in Gujarat",
+        "subheading": "Featured VSD Activity",
+        "description": "Supporting Adivasi hostel students with annual food grains, school kits, and tuition.",
+        "ctaLabel": "Explore this activity",
+        "ctaLink": "../desktop/tribal-upliftment.html",
+        "imageSrc": "../../assets/images/image-01.png",
+        "imageAlt": "Adivasi students holding school kits outside a Gujarat hostel",
+        "videoUrl": "",
+        "attachments": []
+      },
+      {
+        "id": "home-cards-grid",
+        "name": "Explore Our Work — Featured Card",
+        "type": "Activity Card",
+        "heading": "Tapovan Vidhyalay",
+        "subheading": "Education Wing · Est. 2005",
+        "description": "CBSE schooling blended with moral values, yoga, and Jain cultural sanskar for holistic growth.",
+        "ctaLabel": "Learn more",
+        "ctaLink": "../desktop/tapovan-vidhyalay.html",
+        "imageSrc": "../../assets/images/image-03.png",
+        "imageAlt": "Students learning in a Tapovan Vidhyalay classroom",
+        "videoUrl": "https://www.youtube.com/watch?v=placeholder-vsd-tapovan",
+        "attachments": []
+      },
+      {
+        "id": "home-quick-links",
+        "name": "Quick Links & Announcements Strip",
+        "type": "Links & Notice",
+        "heading": "Latest Updates & Media Gallery",
+        "subheading": "Homepage Strip",
+        "description": "[Placeholder: Add upcoming Chaturmas or trust announcement text here.]",
+        "ctaLabel": "Open Gallery",
+        "ctaLink": "#our-work",
+        "imageSrc": "../../assets/images/image-07.png",
+        "imageAlt": "Vardhman Sanskar Dham community gathering",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "tapovan": {
+    "title": "Tapovan Vidhyalay",
+    "slug": "../desktop/tapovan-vidhyalay.html",
+    "liveHref": "../desktop/tapovan-vidhyalay.html",
+    "sections": [
+      {
+        "id": "tapovan-hero",
+        "name": "Hero & School Overview",
+        "type": "Hero Banner",
+        "heading": "Tapovan Vidhyalay — Values-Driven CBSE Education",
+        "subheading": "Education Initiative",
+        "description": "Nurturing young minds with modern academics, cultural roots, and Gyan Deepak scholarship support.",
+        "ctaLabel": "Support a Student",
+        "ctaLink": "#donate",
+        "imageSrc": "../../assets/images/image-03.png",
+        "imageAlt": "Tapovan Vidhyalay classroom",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "animal": {
+    "title": "Animal Welfare (Jivdaya)",
+    "slug": "../desktop/animal-welfare.html",
+    "liveHref": "../desktop/animal-welfare.html",
+    "sections": [
+      {
+        "id": "animal-hero",
+        "name": "Jivdaya & Karuna Bhuvan Hero",
+        "type": "Hero Banner",
+        "heading": "Compassionate Rescue & Shelter Across Mumbai",
+        "subheading": "Jivdaya Wing · Helpline +91 85911 69090",
+        "description": "Mobile animal ambulances, Karuna Bhuvan bird care at Ghatkopar, and Panjrapole cow fodder support.",
+        "ctaLabel": "Call Animal Helpline",
+        "ctaLink": "tel:+918591169090",
+        "imageSrc": "../../assets/images/image-02.png",
+        "imageAlt": "Caregiver tending to rescued cows and birds",
+        "videoUrl": "",
+        "attachments": []
+      },
+      {
+        "id": "animal-ambulance",
+        "name": "Mobile Animal Ambulance Wing",
+        "type": "Program Block",
+        "heading": "24x7 Roadside Rescue & Veterinary Care",
+        "subheading": "Mumbai Ambulance Network",
+        "description": "Dedicated veterinary ambulances responding to injured street animals and birds.",
+        "ctaLabel": "Sponsor Ambulance Fuel",
+        "ctaLink": "#ambulance-wing",
+        "imageSrc": "../../assets/images/image-06.png",
+        "imageAlt": "Animal rescue ambulance team in Mumbai",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "chovihar": {
+    "title": "Chovihar Scheme",
+    "slug": "../desktop/chovihar-scheme.html",
+    "liveHref": "../desktop/chovihar-scheme.html",
+    "sections": [
+      {
+        "id": "chovihar-hero",
+        "name": "Chaturmasik Chovihar Hero",
+        "type": "Hero Banner",
+        "heading": "Chaturmasik Chovihar Scheme for Children",
+        "subheading": "Chovihar Desk · +91 87799 10406",
+        "description": "Inspiring children and families to adopt mindful sunset dining through the VSD Chovihar app and daily Chovihar Houses.",
+        "ctaLabel": "Download Chovihar App",
+        "ctaLink": "https://vsdham.co.in/",
+        "imageSrc": "../../assets/images/image-04.png",
+        "imageAlt": "Families sharing a Chovihar meal before sunset",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "tribal": {
+    "title": "Tribal Upliftment",
+    "slug": "../desktop/tribal-upliftment.html",
+    "liveHref": "../desktop/tribal-upliftment.html",
+    "sections": [
+      {
+        "id": "tribal-hero",
+        "name": "Gujarat Tribal Upliftment Hero",
+        "type": "Hero Banner",
+        "heading": "Empowering Adivasi Hostel Students in Gujarat",
+        "subheading": "Rural & Tribal Seva",
+        "description": "Providing annual food grains, school kits, garments, and hostel support so children can focus on learning.",
+        "ctaLabel": "Sponsor a School Kit",
+        "ctaLink": "#donate",
+        "imageSrc": "../../assets/images/image-01.png",
+        "imageAlt": "Adivasi students holding school kits",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "khichdi": {
+    "title": "Mahavir Khichdi Ghar",
+    "slug": "../desktop/mahavir-khichdi-ghar.html",
+    "liveHref": "../desktop/mahavir-khichdi-ghar.html",
+    "sections": [
+      {
+        "id": "khichdi-hero",
+        "name": "Mahavir Khichdi Ghar Hero",
+        "type": "Hero Banner",
+        "heading": "Serving Daily Warm Meals with Dignity",
+        "subheading": "Food Seva Initiative",
+        "description": "Nutritious, freshly cooked khichdi meals served daily to families, elders, and individuals in need.",
+        "ctaLabel": "Sponsor Daily Meals",
+        "ctaLink": "#donate",
+        "imageSrc": "../../assets/images/image-05.png",
+        "imageAlt": "Volunteers serving warm khichdi meals",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "paryushan": {
+    "title": "Paryushan Aradhana",
+    "slug": "../desktop/paryushan-aradhana.html",
+    "liveHref": "../desktop/paryushan-aradhana.html",
+    "sections": [
+      {
+        "id": "paryushan-hero",
+        "name": "Paryushan & Bal Sanskaran Hero",
+        "type": "Hero Banner",
+        "heading": "Paryushan Aradhana & Sunday Bal Sanskaran",
+        "subheading": "Cultural & Spiritual Seva",
+        "description": "Connecting youth and families with community Aradhana teams, Vaiyavach Dham support, and weekly Bal Sanskaran.",
+        "ctaLabel": "Join Bal Sanskaran",
+        "ctaLink": "#participate",
+        "imageSrc": "../../assets/images/image-07.png",
+        "imageAlt": "Families and children at a Jain cultural gathering",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  },
+  "global": {
+    "title": "Global Links, Social & Footer",
+    "slug": "Shared Across All 14 Screens",
+    "liveHref": "../desktop/homepage.html",
+    "sections": [
+      {
+        "id": "global-social",
+        "name": "Official Social Media & App Links",
+        "type": "Global Links",
+        "heading": "Social Channels & Chovihar App URL",
+        "subheading": "Header & Footer Links",
+        "description": "Replace placeholders with official Instagram, YouTube, Facebook, and mobile app store URLs.",
+        "ctaLabel": "Official Website",
+        "ctaLink": "https://vsdham.co.in/",
+        "imageSrc": "../../assets/stitch-reference-images/vsd_logo_b369c4.png",
+        "imageAlt": "Vardhman Sanskar Dham Official Logo",
+        "videoUrl": "",
+        "attachments": []
+      },
+      {
+        "id": "global-contact",
+        "name": "Head Office & Helpline Numbers",
+        "type": "Trust Details",
+        "heading": "Bhavani Krupa Building, Opera House, Mumbai 400004",
+        "subheading": "Trust Reg. No. E-19790 · Est. 09/12/2001 · 12A Certified",
+        "description": "Animal Helpline: +91 85911 69090 / +91 86552 52573 | Chovihar Desk: +91 87799 10406 | Office (Ajaybhai): +91 93231 99325",
+        "ctaLabel": "Email vsdham@gmail.com",
+        "ctaLink": "mailto:vsdham@gmail.com",
+        "imageSrc": "../../assets/stitch-reference-images/vsd_logo_b369c4.png",
+        "imageAlt": "Vardhman Sanskar Dham Crest",
+        "videoUrl": "",
+        "attachments": []
+      },
+      {
+        "id": "global-donation",
+        "name": "Donation Payment Gateway & UPI",
+        "type": "Donation Config",
+        "heading": "12A Certified Online Donation Link",
+        "subheading": "Donate Modal Action",
+        "description": "Paste the official Razorpay / Trust payment gateway URL used by the Donate button across all pages.",
+        "ctaLabel": "Proceed to Donate",
+        "ctaLink": "https://vsdham.co.in/",
+        "imageSrc": "../../assets/stitch-reference-images/vsd_logo_b369c4.png",
+        "imageAlt": "Trust Donation Badge",
+        "videoUrl": "",
+        "attachments": []
+      }
+    ]
+  }
+}
