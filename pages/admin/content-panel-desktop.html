@@ -209,7 +209,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </button>
           <button id="save-btn" type="button" class="inline-flex items-center gap-1.5 px-gutter-lg py-2 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
             <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
-            <span>Save &amp; Publish</span>
+            <span>Save Demo Changes</span>
           </button>
         </div>
       </div>
@@ -415,8 +415,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </form>
 
-      <p id="supabase-status-note" class="font-body text-body-sm text-light-on-surface-variant bg-light-surface-container-low border border-light-outline-variant rounded-md px-3 py-2">
-        Demo mode — add your Supabase URL &amp; Anon Key in <code class="font-mono text-mono-sm">supabase-config.js</code> to enforce real login.
+      <p id="demo-mode-note" class="font-body text-body-sm text-light-on-surface-variant bg-light-surface-container-low border border-light-outline-variant rounded-md px-3 py-2">
+        Demo mode only — roles are simulated in this browser. Saved edits stay local until you export and commit content.json to GitHub.
       </p>
 
       <div id="demo-role-box" class="border-t border-light-outline-variant pt-gutter-sm flex flex-col gap-gutter-xs">
@@ -443,11 +443,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </div>
       <p class="font-body text-body-sm text-light-on-surface-variant">
-        Copy this JSON and paste it into <code class="font-mono text-mono-sm bg-light-surface-container px-1.5 py-0.5 rounded-sm">content.json</code> in your GitHub repository, then commit to publish your edits to all visitors.
+        Download this file as <code class="font-mono text-mono-sm bg-light-surface-container px-1.5 py-0.5 rounded-sm">content.json</code> at your repository root, then commit it on GitHub. This browser preview is local until that commit is published.
       </p>
       <textarea id="json-export-textarea" readonly rows="12" aria-label="Updated content.json" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low p-3 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
       <div class="flex items-center justify-between gap-gutter-sm">
         <span id="copy-json-status" class="font-label text-label-sm text-light-secondary"></span>
+        <button id="download-json-btn" type="button" class="inline-flex items-center gap-1.5 border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-gutter-md py-2.5 rounded-md font-label text-label-md hover:border-light-primary transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+          <span>Download content.json</span>
+        </button>
         <button id="copy-json-btn" type="button" class="inline-flex items-center gap-1.5 bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_copy</span>
           <span>Copy JSON to Clipboard</span>
@@ -455,17 +459,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </div>
   </div>
-
-  <script>// Vardhman Sanskar Dham — Supabase Auth Configuration
-// 1. Create a free project at https://supabase.com
-// 2. In Supabase Dashboard -> Authentication -> Users -> Add user, create your 1st Super Admin user.
-// 3. Copy your Project URL and anon/public key from Project Settings -> API and paste them below.
-window.VSD_SUPABASE_CONFIG = {
-  url: '',
-  anonKey: ''
-};
-</script>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>(function (global) {
   'use strict';
 
@@ -486,7 +479,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Supporting Adivasi hostel students with annual food grains, school kits, and tuition.',
           ctaLabel: 'Explore this activity',
           ctaLink: '../desktop/tribal-upliftment.html',
-          imageSrc: '../../images/program_tribal_upliftment.jpg',
+          imageSrc: '../../assets/images/image-01.png',
           imageAlt: 'Adivasi students holding school kits outside a Gujarat hostel',
           videoUrl: '',
           attachments: []
@@ -500,12 +493,10 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'CBSE schooling blended with moral values, yoga, and Jain cultural sanskar for holistic growth.',
           ctaLabel: 'Learn more',
           ctaLink: '../desktop/tapovan-vidhyalay.html',
-          imageSrc: '../../images/program_education.jpg',
+          imageSrc: '../../assets/images/image-03.png',
           imageAlt: 'Students learning in a Tapovan Vidhyalay classroom',
           videoUrl: 'https://www.youtube.com/watch?v=placeholder-vsd-tapovan',
-          attachments: [
-            { name: 'VSD_Annual_Overview_2025.pdf', size: '1.4 MB' }
-          ]
+          attachments: []
         },
         {
           id: 'home-quick-links',
@@ -516,12 +507,10 @@ window.VSD_SUPABASE_CONFIG = {
           description: '[Placeholder: Add upcoming Chaturmas or trust announcement text here.]',
           ctaLabel: 'Open Gallery',
           ctaLink: '#our-work',
-          imageSrc: '../../images/hero_community_seva.jpg',
+          imageSrc: '../../assets/images/image-07.png',
           imageAlt: 'Vardhman Sanskar Dham community gathering',
           videoUrl: '',
-          attachments: [
-            { name: 'Trust_12A_Certificate_E19790.pdf', size: '420 KB' }
-          ]
+          attachments: []
         }
       ]
     },
@@ -539,12 +528,10 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Nurturing young minds with modern academics, cultural roots, and Gyan Deepak scholarship support.',
           ctaLabel: 'Support a Student',
           ctaLink: '#donate',
-          imageSrc: '../../images/program_education.jpg',
+          imageSrc: '../../assets/images/image-03.png',
           imageAlt: 'Tapovan Vidhyalay classroom',
           videoUrl: '',
-          attachments: [
-            { name: 'Tapovan_Admission_Prospectus.pdf', size: '2.1 MB' }
-          ]
+          attachments: []
         }
       ]
     },
@@ -562,7 +549,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Mobile animal ambulances, Karuna Bhuvan bird care at Ghatkopar, and Panjrapole cow fodder support.',
           ctaLabel: 'Call Animal Helpline',
           ctaLink: 'tel:+918591169090',
-          imageSrc: '../../images/program_animal_welfare.jpg',
+          imageSrc: '../../assets/images/image-02.png',
           imageAlt: 'Caregiver tending to rescued cows and birds',
           videoUrl: '',
           attachments: []
@@ -576,7 +563,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Dedicated veterinary ambulances responding to injured street animals and birds.',
           ctaLabel: 'Sponsor Ambulance Fuel',
           ctaLink: '#ambulance-wing',
-          imageSrc: '../../images/program_animal_ambulance.jpg',
+          imageSrc: '../../assets/images/image-06.png',
           imageAlt: 'Animal rescue ambulance team in Mumbai',
           videoUrl: '',
           attachments: []
@@ -597,12 +584,10 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Inspiring children and families to adopt mindful sunset dining through the VSD Chovihar app and daily Chovihar Houses.',
           ctaLabel: 'Download Chovihar App',
           ctaLink: 'https://vsdham.co.in/',
-          imageSrc: '../../images/program_chovihar.jpg',
+          imageSrc: '../../assets/images/image-04.png',
           imageAlt: 'Families sharing a Chovihar meal before sunset',
           videoUrl: '',
-          attachments: [
-            { name: 'Chovihar_Rules_&_Timings.pdf', size: '680 KB' }
-          ]
+          attachments: []
         }
       ]
     },
@@ -620,7 +605,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Providing annual food grains, school kits, garments, and hostel support so children can focus on learning.',
           ctaLabel: 'Sponsor a School Kit',
           ctaLink: '#donate',
-          imageSrc: '../../images/program_tribal_upliftment.jpg',
+          imageSrc: '../../assets/images/image-01.png',
           imageAlt: 'Adivasi students holding school kits',
           videoUrl: '',
           attachments: []
@@ -641,7 +626,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Nutritious, freshly cooked khichdi meals served daily to families, elders, and individuals in need.',
           ctaLabel: 'Sponsor Daily Meals',
           ctaLink: '#donate',
-          imageSrc: '../../images/program_khichdi_ghar.jpg',
+          imageSrc: '../../assets/images/image-05.png',
           imageAlt: 'Volunteers serving warm khichdi meals',
           videoUrl: '',
           attachments: []
@@ -662,12 +647,10 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Connecting youth and families with community Aradhana teams, Vaiyavach Dham support, and weekly Bal Sanskaran.',
           ctaLabel: 'Join Bal Sanskaran',
           ctaLink: '#participate',
-          imageSrc: '../../images/program_jain_culture.jpg',
+          imageSrc: '../../assets/images/image-07.png',
           imageAlt: 'Families and children at a Jain cultural gathering',
           videoUrl: '',
-          attachments: [
-            { name: 'Paryushan_Schedule_Placeholder.pdf', size: '510 KB' }
-          ]
+          attachments: []
         }
       ]
     },
@@ -685,7 +668,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Replace placeholders with official Instagram, YouTube, Facebook, and mobile app store URLs.',
           ctaLabel: 'Official Website',
           ctaLink: 'https://vsdham.co.in/',
-          imageSrc: '../../uploads/vsd_logo-b369c4.png',
+          imageSrc: '../../assets/stitch-reference-images/vsd_logo_b369c4.png',
           imageAlt: 'Vardhman Sanskar Dham Official Logo',
           videoUrl: '',
           attachments: []
@@ -699,7 +682,7 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Animal Helpline: +91 85911 69090 / +91 86552 52573 | Chovihar Desk: +91 87799 10406 | Office (Ajaybhai): +91 93231 99325',
           ctaLabel: 'Email vsdham@gmail.com',
           ctaLink: 'mailto:vsdham@gmail.com',
-          imageSrc: '../../uploads/vsd_logo-b369c4.png',
+          imageSrc: '../../assets/stitch-reference-images/vsd_logo_b369c4.png',
           imageAlt: 'Vardhman Sanskar Dham Crest',
           videoUrl: '',
           attachments: []
@@ -713,12 +696,10 @@ window.VSD_SUPABASE_CONFIG = {
           description: 'Paste the official Razorpay / Trust payment gateway URL used by the Donate button across all pages.',
           ctaLabel: 'Proceed to Donate',
           ctaLink: 'https://vsdham.co.in/',
-          imageSrc: '../../uploads/vsd_logo-b369c4.png',
+          imageSrc: '../../assets/stitch-reference-images/vsd_logo_b369c4.png',
           imageAlt: 'Trust Donation Badge',
           videoUrl: '',
-          attachments: [
-            { name: 'Bank_Transfer_Details_E19790.pdf', size: '310 KB' }
-          ]
+          attachments: []
         }
       ]
     }
@@ -728,6 +709,32 @@ window.VSD_SUPABASE_CONFIG = {
 
   function clone(obj) {
     return JSON.parse(JSON.stringify(obj));
+  }
+
+  var LEGACY_MEDIA_PATHS = {
+    'program_tribal_upliftment.jpg': '../../assets/images/image-01.png',
+    'program_animal_welfare.jpg': '../../assets/images/image-02.png',
+    'program_education.jpg': '../../assets/images/image-03.png',
+    'program_chovihar.jpg': '../../assets/images/image-04.png',
+    'program_khichdi_ghar.jpg': '../../assets/images/image-05.png',
+    'program_animal_ambulance.jpg': '../../assets/images/image-06.png',
+    'program_jain_culture.jpg': '../../assets/images/image-07.png',
+    'hero_community_seva.jpg': '../../assets/images/image-07.png',
+    'vsd_logo-b369c4.png': '../../assets/stitch-reference-images/vsd_logo_b369c4.png'
+  };
+
+  function normalizeMediaPaths(data) {
+    var normalized = clone(data || basePages);
+    Object.keys(normalized || {}).forEach(function (pageKey) {
+      var page = normalized[pageKey];
+      if (!page || !Array.isArray(page.sections)) return;
+      page.sections.forEach(function (section) {
+        if (typeof section.imageSrc !== 'string') return;
+        var filename = section.imageSrc.split(/[\/]/).pop();
+        if (LEGACY_MEDIA_PATHS[filename]) section.imageSrc = LEGACY_MEDIA_PATHS[filename];
+      });
+    });
+    return normalized;
   }
 
   function readStorage() {
@@ -747,8 +754,7 @@ window.VSD_SUPABASE_CONFIG = {
 
   function getPages() {
     var saved = readStorage();
-    if (saved) return saved;
-    return clone(basePages);
+    return normalizeMediaPaths(saved || basePages);
   }
 
   function savePages(data) {
@@ -845,11 +851,16 @@ window.VSD_SUPABASE_CONFIG = {
       if (list.length > 0) {
         el.hidden = false;
         el.innerHTML = list.map(function (att) {
-          return '<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">' +
+          var attUrl = att.dataUrl || att.url || '';
+          var tag = attUrl ? 'a' : 'span';
+          var openAttrs = attUrl ? ' href="' + escapeHtml(attUrl) + '" target="_blank" rel="noopener noreferrer"' : '';
+          var closeTag = attUrl ? 'a' : 'span';
+          return '<' + tag + openAttrs + ' class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">' +
             '<span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">description</span>' +
             '<span>' + escapeHtml(att.name) + '</span>' +
             (att.size ? '<span class="text-light-on-surface-variant">(' + escapeHtml(att.size) + ')</span>' : '') +
-            '</span>';
+            (attUrl ? '<span class="font-label text-light-secondary">Open</span>' : '') +
+            '</' + closeTag + '>';
         }).join('');
       } else {
         el.hidden = true;
@@ -1053,7 +1064,7 @@ window.VSD_SUPABASE_CONFIG = {
         })
         .then(function (json) {
           if (json && json.homepage) {
-            basePages = json;
+            basePages = normalizeMediaPaths(json);
           }
           if (typeof callback === 'function') callback(getPages());
         })
@@ -1093,7 +1104,7 @@ window.VSD_SUPABASE_CONFIG = {
   };
 })(window);
 </script>
-  <script data-stitch-original-script="4d202b3315136470===../../images/hero_community_seva.jpg">
+  <script data-stitch-original-script="4d202b3315136470===../../assets/images/image-07.png">
     (function () {
       var STORAGE_KEY = window.VSDContent.STORAGE_KEY;
       var defaultPages = window.VSDContent.getDefaultPages();
@@ -1286,12 +1297,16 @@ window.VSD_SUPABASE_CONFIG = {
           var attachmentsHtml = '';
           if (sec.attachments && sec.attachments.length > 0) {
             attachmentsHtml = sec.attachments.map(function (att, attIdx) {
+              var attUrl = att.dataUrl || att.url || '';
+              var preview = attUrl && /^image\//i.test(att.type || '')
+                ? '<a href="' + escapeHtml(attUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="View ' + escapeHtml(att.name) + '"><img src="' + escapeHtml(attUrl) + '" alt="' + escapeHtml(att.name) + '" class="w-14 h-10 object-cover rounded-sm border border-light-outline-variant"></a>'
+                : (attUrl ? '<a href="' + escapeHtml(attUrl) + '" target="_blank" rel="noopener noreferrer" download="' + escapeHtml(att.name) + '" class="font-label text-label-sm text-light-secondary underline shrink-0">View / Download</a>' : '');
               return '<div class="flex items-center justify-between gap-2 bg-light-surface-container-low border border-light-outline-variant rounded-sm px-2.5 py-1.5">' +
                 '<div class="flex items-center gap-2 min-w-0">' +
                 '<span class="material-symbols-outlined text-[16px] text-light-primary shrink-0">description</span>' +
                 '<span class="font-mono text-mono-sm text-light-on-surface truncate">' + escapeHtml(att.name) + '</span>' +
                 '<span class="font-body text-body-sm text-light-on-surface-variant shrink-0">(' + escapeHtml(att.size) + ')</span>' +
-                '</div>' +
+                '</div>' + preview +
                 '<button type="button" data-remove-att="' + attIdx + '" aria-label="Remove attachment" class="text-light-on-surface-variant hover:text-light-primary shrink-0">' +
                 '<span class="material-symbols-outlined text-[16px]">delete</span>' +
                 '</button>' +
@@ -1466,17 +1481,29 @@ window.VSD_SUPABASE_CONFIG = {
 
           function handleAttachmentFiles(fileList) {
             if (!fileList || !fileList.length) return;
-            Array.prototype.forEach.call(fileList, function (f) {
-              var kb = Math.max(1, Math.round(f.size / 1024));
-              var sizeStr = kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : kb + ' KB';
-              if (f.type && f.type.startsWith('video/')) {
-                sec.videoUrl = f.name + ' (' + sizeStr + ')';
-              } else {
-                sec.attachments.push({ name: f.name, size: sizeStr });
-              }
+            Array.prototype.forEach.call(fileList, function (file) {
+              var reader = new FileReader();
+              reader.onload = function (event) {
+                var kb = Math.max(1, Math.round(file.size / 1024));
+                var sizeStr = kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : kb + ' KB';
+                var attachment = {
+                  name: file.name,
+                  size: sizeStr,
+                  type: file.type || 'application/octet-stream',
+                  dataUrl: event.target.result
+                };
+                sec.attachments = Array.isArray(sec.attachments) ? sec.attachments : [];
+                sec.attachments.push(attachment);
+                if (file.type && file.type.startsWith('video/')) {
+                  sec.videoUrl = event.target.result;
+                  sec.videoName = file.name;
+                }
+                markDirty();
+                renderSections();
+              };
+              reader.onerror = function () { window.alert('Could not read ' + file.name + '. Please try again.'); };
+              reader.readAsDataURL(file);
             });
-            markDirty();
-            renderSections();
           }
 
           attInput.addEventListener('change', function () {
@@ -1503,6 +1530,11 @@ window.VSD_SUPABASE_CONFIG = {
           card.querySelectorAll('[data-remove-att]').forEach(function (rmBtn) {
             rmBtn.addEventListener('click', function () {
               var idx = parseInt(rmBtn.getAttribute('data-remove-att'), 10);
+              var removedAttachment = sec.attachments[idx];
+              if (removedAttachment && sec.videoName === removedAttachment.name) {
+                sec.videoUrl = '';
+                sec.videoName = '';
+              }
               sec.attachments.splice(idx, 1);
               markDirty();
               renderSections();
@@ -1603,50 +1635,8 @@ window.VSD_SUPABASE_CONFIG = {
       if (closeLoginBtn && loginModal) {
         closeLoginBtn.addEventListener('click', function () { loginModal.hidden = true; });
       }
-      var sbConfig = window.VSD_SUPABASE_CONFIG || {};
-      var sbClient = (sbConfig.url && sbConfig.anonKey && window.supabase && window.supabase.createClient)
-        ? window.supabase.createClient(sbConfig.url, sbConfig.anonKey)
-        : null;
       var loginErrorEl = document.getElementById('login-error');
-      var signoutBtn = document.getElementById('signout-btn');
-      var demoRoleBox = document.getElementById('demo-role-box');
-      var supabaseStatusNote = document.getElementById('supabase-status-note');
-
-      function applySupabaseUser(user) {
-        var metaRole = (user.app_metadata && user.app_metadata.role) || (user.user_metadata && user.user_metadata.role) || 'super_admin';
-        var displayName = (user.user_metadata && user.user_metadata.full_name) || (user.email ? user.email.split('@')[0] : 'Admin');
-        currentUser = { name: displayName, email: user.email || '', role: metaRole };
-        if (closeLoginBtn) closeLoginBtn.hidden = false;
-        if (signoutBtn) signoutBtn.hidden = false;
-        if (loginModal) loginModal.hidden = true;
-        renderAll();
-      }
-
-      if (sbClient) {
-        if (demoRoleBox) demoRoleBox.hidden = true;
-        if (supabaseStatusNote) supabaseStatusNote.textContent = 'Supabase Auth active — sign in with an authorized account.';
-        sbClient.auth.getSession().then(function (res) {
-          var session = res && res.data && res.data.session;
-          if (session && session.user) {
-            applySupabaseUser(session.user);
-          } else {
-            if (closeLoginBtn) closeLoginBtn.hidden = true;
-            if (signoutBtn) signoutBtn.hidden = true;
-            if (loginModal) loginModal.hidden = false;
-          }
-        });
-      }
-
-      if (signoutBtn) {
-        signoutBtn.addEventListener('click', function () {
-          if (!sbClient) return;
-          sbClient.auth.signOut().then(function () {
-            if (closeLoginBtn) closeLoginBtn.hidden = true;
-            if (signoutBtn) signoutBtn.hidden = true;
-            if (loginModal) loginModal.hidden = false;
-          });
-        });
-      }
+      var demoModeNote = document.getElementById('demo-mode-note');
 
       if (loginModal) {
         loginModal.addEventListener('click', function (e) {
@@ -1668,16 +1658,6 @@ window.VSD_SUPABASE_CONFIG = {
           if (loginErrorEl) { loginErrorEl.hidden = true; loginErrorEl.textContent = ''; }
           var emailVal = loginEmailInput.value.trim();
           var pwVal = loginPasswordInput.value;
-          if (sbClient) {
-            sbClient.auth.signInWithPassword({ email: emailVal, password: pwVal }).then(function (res) {
-              if (res.error) {
-                if (loginErrorEl) { loginErrorEl.textContent = res.error.message; loginErrorEl.hidden = false; }
-                return;
-              }
-              if (res.data && res.data.user) applySupabaseUser(res.data.user);
-            });
-            return;
-          }
           var lowerEmail = emailVal.toLowerCase();
           var found = usersList.filter(function (u) { return u.email.toLowerCase() === lowerEmail; })[0];
           if (found) {
@@ -1732,10 +1712,12 @@ window.VSD_SUPABASE_CONFIG = {
 
       if (saveBtn) {
         saveBtn.addEventListener('click', function () {
-          window.VSDContent.savePages(pagesData);
-          if (unsavedBadge) unsavedBadge.hidden = true;
+          var didSave = window.VSDContent.savePages(pagesData);
+          if (didSave && unsavedBadge) unsavedBadge.hidden = true;
           if (saveToast && saveToastText) {
-            saveToastText.textContent = 'Saved & published to live website pages for ' + pagesData[activePageId].title + '.';
+            saveToastText.textContent = didSave
+              ? 'Saved in this browser only. Download content.json and commit it to GitHub to share.'
+              : 'Could not save locally. Remove large media files or export your JSON before continuing.';
             saveToast.hidden = false;
           }
         });
@@ -1761,6 +1743,7 @@ window.VSD_SUPABASE_CONFIG = {
       var closeJsonModalBtn = document.getElementById('close-json-modal');
       var jsonExportTextarea = document.getElementById('json-export-textarea');
       var copyJsonBtn = document.getElementById('copy-json-btn');
+      var downloadJsonBtn = document.getElementById('download-json-btn');
       var copyJsonStatus = document.getElementById('copy-json-status');
 
       if (exportJsonBtn && jsonExportModal && jsonExportTextarea) {
@@ -1776,6 +1759,21 @@ window.VSD_SUPABASE_CONFIG = {
       if (jsonExportModal) {
         jsonExportModal.addEventListener('click', function (e) { if (e.target === jsonExportModal) jsonExportModal.hidden = true; });
       }
+      if (downloadJsonBtn && jsonExportTextarea) {
+        downloadJsonBtn.addEventListener('click', function () {
+          var blob = new Blob([jsonExportTextarea.value], { type: 'application/json' });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement('a');
+          link.href = url;
+          link.download = 'content.json';
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          global.setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+          if (copyJsonStatus) copyJsonStatus.textContent = 'Downloaded. Replace content.json at the GitHub repository root and commit.';
+        });
+      }
+
       if (copyJsonBtn && jsonExportTextarea) {
         copyJsonBtn.addEventListener('click', function () {
           var text = jsonExportTextarea.value;
